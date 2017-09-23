@@ -4,7 +4,9 @@ Most of codes are in the Class directory. Followings are explanation of classes.
 
 ## Game logic
 **Entities** Objects with properties like id, location, velocity, acceleration and mass.
+
 **Environment** A 2D array of int for the environment where all of objects are placed.
+
 **Example** How to initialize the environment and entities. Tick method is needed to be called periodically by a timer to move objects.
 
 ## Math
