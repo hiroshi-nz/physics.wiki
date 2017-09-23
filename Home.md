@@ -2,7 +2,7 @@ Welcome to the physics wiki!
 
 Most of codes are in the Class directory.
 
-#Game logic#
+## Game logic
 **Entities** Objects with properties like id, location, velocity, acceleration and mass.
 **Environment** A 2D array of int for the environment where all of objects are placed.
 
